@@ -1,0 +1,7 @@
+{
+  "versionCode": 1,
+  "versionName": "1.1",
+  "forceUpdate": false,
+  "updateMessage": "New update available!",
+  "downloadUrl": "https://github.com/USERNAME/REPOSITORY/releases/download/v1.1/app.apk"
+}
